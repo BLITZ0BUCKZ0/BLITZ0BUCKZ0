@@ -5,3 +5,5 @@
 <img src="https://file.garden/axbTXuIDcCmsGbUG/ghhjfskfksjf.gif"> <a href="https://hits.sh/github.com/BLITZ0BUCKZ0/"><img alt="Hits" src="https://hits.sh/github.com/BLITZ0BUCKZ0.svg?style=for-the-badge&label=sinners&color=bd0533&labelColor=f7cf9c"> 
 
 <img src="https://file.garden/axbTXuIDcCmsGbUG/ghhjfskfksjf.gif" align="left" />
+
+</p>
