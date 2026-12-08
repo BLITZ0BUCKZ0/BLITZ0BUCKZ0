@@ -22,7 +22,10 @@
  <tr><td align="center"> 
 <p align="center">
   <sub><a href="https://github.com/disorderlyfashion">main </a><br>
-    <sub><a </sub>${\textsf{\color{#f0e7d0}let　\color{#debda7}me　\color{#c07f71}know　\color{#a24141}if　>　}}$
+    <sub><a </sub>${\textsf{\color{#f0e7d0}let　\color{#debda7}me　\color{#c07f71}know　\color{#a24141}if　}}$<br>
+    <sub><a </sub>${\textsf{\color{#8d2525}I　\color{#6b212c}follow　\color{#471a21}someone　\color{#451a27}problematic　}}$<br>
+      ㅤ<br>
+    <sub><a </sub>${\textsf{\color{#471a21}block　\color{#6b212c}if　\color{#8d2525}unwanted　}}$
 </p>
  </td>
    <td align="right">
